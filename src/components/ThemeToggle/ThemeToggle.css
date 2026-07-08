@@ -1,0 +1,66 @@
+.header-right{
+    margin-left: 20rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+   align-items: center;
+}
+.toggle_box{
+   padding: 0.6rem;
+   display: flex;
+   width: 80px;
+   border-radius: 15px;
+   border: none;
+   /* align-items: start; */
+    background-image: linear-gradient( to right, blue, rgb(17, 227, 255));
+}
+.toggleButton{
+    border-radius: 50%;
+    height: 20px;
+    width: 20px;
+    border: none;
+    outline: none;
+    background-color:  hsl(230, 17%, 14%);
+}
+
+
+@media screen and (max-width: 600px) {
+   .header-right{
+     display: grid;
+     grid-template-columns: 1fr 1fr;
+     right: 20rem;
+     
+     width: 600px;
+     position: relative;
+  }
+  .toggle-text{
+    position: relative;
+    /* top: 1rem; */
+  }
+}
+
+
+
+@media screen and (max-width: 1020px) {
+   .header-right{
+     display: inline;
+  }
+  .toggle-text{
+    position: relative;
+    /* top: 1rem; */
+  }
+}
+
+@media screen and (max-width: 600px) {
+   .header-right{
+     display: grid;
+     grid-template-columns: 1fr 1fr;
+     right: 20rem;
+     
+     width: 600px;
+     position: relative;
+  }
+  .toggle-text{
+    position: relative;
+    /* top: 1rem; */
+  }
+}

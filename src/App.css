@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.dark{
+    background-color:  #020714;
+    color: #fff;
+     transition: 0.3s ease;
+
+      --card-bg:  #0a142e;
+  --card-hover: hsl(228, 26%, 27%);
+}
+
+.light{
+    background-color: #fff;
+    color: #000;
+     transition: 0.3s ease;
+
+     --card-bg: hsl(227, 47%, 96%);
+  --card-hover: hsl(232, 33%, 91%);
+}
+

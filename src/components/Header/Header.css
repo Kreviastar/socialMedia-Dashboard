@@ -1,0 +1,23 @@
+.header__container{
+    display: grid;
+    line-height: 2.5rem;
+    height: 5rem;
+    top: 2rem;
+    position: relative;
+    justify-content: space-between;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+@media screen and (max-width: 1020px) {
+  .header__container{
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+@media screen and (max-width: 600px) {
+   .header__container{
+    grid-template-columns: 1fr;
+    margin-bottom: 4rem;
+    position: relative;
+  }
+}
